@@ -1,0 +1,22 @@
+[
+  {
+    "pair": "Q1/case_038-add",
+    "bytes": 58555,
+    "sha256": "71fac959041cb219dcf1c384889a775a6d77ff126715320c8043760d38019403",
+    "nodes": [
+      9,
+      11
+    ],
+    "title": "Clinic visits"
+  },
+  {
+    "pair": "D1/case_105-add",
+    "bytes": 223,
+    "sha256": "61d12ef8668a367f5ecfefa591dc20a0f9a747358e48603bf5b897bdcf2c68c9",
+    "nodes": [
+      6,
+      7
+    ],
+    "title": "Golf earnings"
+  }
+]

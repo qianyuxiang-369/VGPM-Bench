@@ -1,0 +1,8 @@
+你在 /workspace 中完成一个数据处理任务。
+- 原始输入数据在 inputs/ 目录。
+- 任务要求见 requirement.md,其中 Output 部分是交付契约。
+- 本环境已启用 Genome 插件(genome_* 工具)。库里有一条或几条可复用的历史经验(graph+脚本)。是否使用、检索哪条、直接复用还是适配,由你自行决定;本任务由你自主完成,确认执行计划、提交修订与运行都无需等待人工确认。
+- 判分只认你用 genome_submit_run(run_id=...) 显式提交的那次运行:评分器直接读取该 run 声明的交付产物。自己写到工作区或 result/ 的文件不参与判分;未提交视为未交付。多次提交时以最后一次有效提交为准。
+- 直接复用:genome_list / genome_get 了解经验,genome_prepare_run 准备计划,genome_confirm_run 执行。
+- 适配:先让目标 run 结束(genome_status 确认),然后 genome_prepare_revision(run_id, reason, editable_scripts, verification_resources)创建可编辑副本;需要改动图结构(增删节点、调整依赖、输出组装)时传 allow_graph_edit=true,副本中的 graph.yaml 和 scripts/ 都可以改(可以新增脚本文件);改完后用 genome_run(revision_id=..., params=..., change_summary=...) 运行修订副本,修订副本直接运行,不需要回归用例,也不会发布新版本。
+- 运行是异步的:提交后结束当前轮,运行完成会有通知;用 genome_status 查询状态与产物位置。可以继续修改、继续运行,直到你认为满足任务要求,再提交。

@@ -1,0 +1,812 @@
+{
+  "16384": {
+    "DeepSeek": {
+      "all": {
+        "both": 12,
+        "degenerate": true,
+        "difference_pp": 0.0,
+        "explicit": {
+          "derived": 12,
+          "dual": 6,
+          "empty": 0,
+          "input_tokens": 42409,
+          "length": 0,
+          "new_correct": 6,
+          "old_kept": 6,
+          "output_tokens": 40609,
+          "pass_both": 12,
+          "seconds": 210.531,
+          "visible": 12
+        },
+        "explicit_only": 0,
+        "family_deltas": {
+          "038": 0,
+          "053": 0,
+          "105": 0,
+          "139": 0,
+          "163": 0,
+          "223": 0
+        },
+        "inline": {
+          "derived": 12,
+          "dual": 6,
+          "empty": 0,
+          "input_tokens": 38401,
+          "length": 0,
+          "new_correct": 6,
+          "old_kept": 6,
+          "output_tokens": 42593,
+          "pass_both": 12,
+          "seconds": 222.713,
+          "visible": 12
+        },
+        "inline_only": 0,
+        "n": 12,
+        "neither": 0,
+        "percentile95_pp": [
+          0.0,
+          0.0
+        ],
+        "signflip_p": 1.0
+      },
+      "branch_extension": {
+        "both": 4,
+        "explicit": {
+          "derived": 4,
+          "dual": 4,
+          "empty": 0,
+          "input_tokens": 14803,
+          "length": 0,
+          "new_correct": 4,
+          "old_kept": 4,
+          "output_tokens": 19251,
+          "pass_both": 4,
+          "seconds": 91.537,
+          "visible": 4
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 4,
+          "dual": 4,
+          "empty": 0,
+          "input_tokens": 13404,
+          "length": 0,
+          "new_correct": 4,
+          "old_kept": 4,
+          "output_tokens": 18305,
+          "pass_both": 4,
+          "seconds": 91.193,
+          "visible": 4
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 0
+      },
+      "intermediate_reuse": {
+        "both": 2,
+        "explicit": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 6451,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 2865,
+          "pass_both": 2,
+          "seconds": 16.469,
+          "visible": 2
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 5846,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 3820,
+          "pass_both": 2,
+          "seconds": 21.912,
+          "visible": 2
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 0
+      },
+      "operation_replacement": {
+        "both": 4,
+        "explicit": {
+          "derived": 4,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 14781,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 14438,
+          "pass_both": 4,
+          "seconds": 78.271,
+          "visible": 4
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 4,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 13382,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 17428,
+          "pass_both": 4,
+          "seconds": 91.71,
+          "visible": 4
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 0
+      },
+      "parameter_change": {
+        "both": 2,
+        "explicit": {
+          "derived": 2,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 6374,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 4055,
+          "pass_both": 2,
+          "seconds": 24.254,
+          "visible": 2
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 2,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 5769,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 3040,
+          "pass_both": 2,
+          "seconds": 17.898,
+          "visible": 2
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 0
+      }
+    },
+    "Qwen": {
+      "all": {
+        "both": 10,
+        "degenerate": false,
+        "difference_pp": 8.33,
+        "explicit": {
+          "derived": 11,
+          "dual": 6,
+          "empty": 1,
+          "input_tokens": 48544,
+          "length": 1,
+          "new_correct": 6,
+          "old_kept": 6,
+          "output_tokens": 46964,
+          "pass_both": 11,
+          "seconds": 251.308,
+          "visible": 11
+        },
+        "explicit_only": 1,
+        "family_deltas": {
+          "108": 0,
+          "140": 0,
+          "145": 0,
+          "159": 0,
+          "231": 1,
+          "243": 0
+        },
+        "inline": {
+          "derived": 10,
+          "dual": 6,
+          "empty": 2,
+          "input_tokens": 45328,
+          "length": 2,
+          "new_correct": 6,
+          "old_kept": 6,
+          "output_tokens": 64199,
+          "pass_both": 10,
+          "seconds": 348.232,
+          "visible": 10
+        },
+        "inline_only": 0,
+        "n": 12,
+        "neither": 1,
+        "percentile95_pp": [
+          0.0,
+          25.0
+        ],
+        "signflip_p": 1.0
+      },
+      "branch_extension": {
+        "both": 2,
+        "explicit": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 6474,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 7616,
+          "pass_both": 2,
+          "seconds": 37.517,
+          "visible": 2
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 5878,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 10375,
+          "pass_both": 2,
+          "seconds": 52.049,
+          "visible": 2
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 0
+      },
+      "intermediate_reuse": {
+        "both": 4,
+        "explicit": {
+          "derived": 4,
+          "dual": 4,
+          "empty": 0,
+          "input_tokens": 17867,
+          "length": 0,
+          "new_correct": 4,
+          "old_kept": 4,
+          "output_tokens": 10476,
+          "pass_both": 4,
+          "seconds": 56.354,
+          "visible": 4
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 4,
+          "dual": 4,
+          "empty": 0,
+          "input_tokens": 16855,
+          "length": 0,
+          "new_correct": 4,
+          "old_kept": 4,
+          "output_tokens": 13699,
+          "pass_both": 4,
+          "seconds": 73.82,
+          "visible": 4
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 0
+      },
+      "operation_replacement": {
+        "both": 1,
+        "explicit": {
+          "derived": 2,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 6476,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 7570,
+          "pass_both": 2,
+          "seconds": 40.84,
+          "visible": 2
+        },
+        "explicit_only": 1,
+        "inline": {
+          "derived": 1,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 5880,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 21116,
+          "pass_both": 1,
+          "seconds": 121.591,
+          "visible": 1
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 0
+      },
+      "parameter_change": {
+        "both": 3,
+        "explicit": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 17727,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 21302,
+          "pass_both": 3,
+          "seconds": 116.597,
+          "visible": 3
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 16715,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 19009,
+          "pass_both": 3,
+          "seconds": 100.772,
+          "visible": 3
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 1
+      }
+    }
+  },
+  "4096": {
+    "DeepSeek": {
+      "all": {
+        "both": 8,
+        "degenerate": false,
+        "difference_pp": -16.67,
+        "explicit": {
+          "derived": 8,
+          "dual": 6,
+          "empty": 4,
+          "input_tokens": 42409,
+          "length": 4,
+          "new_correct": 4,
+          "old_kept": 6,
+          "output_tokens": 33131,
+          "pass_both": 8,
+          "seconds": 176.996,
+          "visible": 8
+        },
+        "explicit_only": 0,
+        "family_deltas": {
+          "038": 0,
+          "053": 0,
+          "105": -1,
+          "139": -1,
+          "163": 0,
+          "223": 0
+        },
+        "inline": {
+          "derived": 10,
+          "dual": 6,
+          "empty": 2,
+          "input_tokens": 38401,
+          "length": 2,
+          "new_correct": 5,
+          "old_kept": 6,
+          "output_tokens": 30260,
+          "pass_both": 10,
+          "seconds": 160.559,
+          "visible": 10
+        },
+        "inline_only": 2,
+        "n": 12,
+        "neither": 2,
+        "percentile95_pp": [
+          -33.33,
+          0.0
+        ],
+        "signflip_p": 0.5
+      },
+      "branch_extension": {
+        "both": 2,
+        "explicit": {
+          "derived": 2,
+          "dual": 4,
+          "empty": 2,
+          "input_tokens": 14803,
+          "length": 2,
+          "new_correct": 2,
+          "old_kept": 4,
+          "output_tokens": 13994,
+          "pass_both": 2,
+          "seconds": 71.425,
+          "visible": 2
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 3,
+          "dual": 4,
+          "empty": 1,
+          "input_tokens": 13404,
+          "length": 1,
+          "new_correct": 3,
+          "old_kept": 4,
+          "output_tokens": 14349,
+          "pass_both": 3,
+          "seconds": 75.588,
+          "visible": 3
+        },
+        "inline_only": 1,
+        "n": 4,
+        "neither": 1
+      },
+      "intermediate_reuse": {
+        "both": 2,
+        "explicit": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 6451,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 4209,
+          "pass_both": 2,
+          "seconds": 21.723,
+          "visible": 2
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 2,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 5846,
+          "length": 0,
+          "new_correct": 2,
+          "old_kept": 2,
+          "output_tokens": 3221,
+          "pass_both": 2,
+          "seconds": 17.3,
+          "visible": 2
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 0
+      },
+      "operation_replacement": {
+        "both": 3,
+        "explicit": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 14781,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 9525,
+          "pass_both": 3,
+          "seconds": 52.082,
+          "visible": 3
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 13382,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 10869,
+          "pass_both": 3,
+          "seconds": 56.534,
+          "visible": 3
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 1
+      },
+      "parameter_change": {
+        "both": 1,
+        "explicit": {
+          "derived": 1,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 6374,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 5403,
+          "pass_both": 1,
+          "seconds": 31.766,
+          "visible": 1
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 2,
+          "dual": 0,
+          "empty": 0,
+          "input_tokens": 5769,
+          "length": 0,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 1821,
+          "pass_both": 2,
+          "seconds": 11.137,
+          "visible": 2
+        },
+        "inline_only": 1,
+        "n": 2,
+        "neither": 0
+      }
+    },
+    "Qwen": {
+      "all": {
+        "both": 7,
+        "degenerate": false,
+        "difference_pp": 0.0,
+        "explicit": {
+          "derived": 8,
+          "dual": 6,
+          "empty": 4,
+          "input_tokens": 48544,
+          "length": 4,
+          "new_correct": 4,
+          "old_kept": 6,
+          "output_tokens": 30696,
+          "pass_both": 8,
+          "seconds": 158.091,
+          "visible": 8
+        },
+        "explicit_only": 1,
+        "family_deltas": {
+          "108": 1,
+          "140": -1,
+          "145": 0,
+          "159": 0,
+          "231": 0,
+          "243": 0
+        },
+        "inline": {
+          "derived": 8,
+          "dual": 6,
+          "empty": 2,
+          "input_tokens": 45328,
+          "length": 4,
+          "new_correct": 4,
+          "old_kept": 4,
+          "output_tokens": 33863,
+          "pass_both": 8,
+          "seconds": 179.706,
+          "visible": 8
+        },
+        "inline_only": 1,
+        "n": 12,
+        "neither": 3,
+        "percentile95_pp": [
+          -25.0,
+          25.0
+        ],
+        "signflip_p": 1.0
+      },
+      "branch_extension": {
+        "both": 1,
+        "explicit": {
+          "derived": 1,
+          "dual": 2,
+          "empty": 1,
+          "input_tokens": 6474,
+          "length": 1,
+          "new_correct": 1,
+          "old_kept": 2,
+          "output_tokens": 5470,
+          "pass_both": 1,
+          "seconds": 20.734,
+          "visible": 1
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 1,
+          "dual": 2,
+          "empty": 0,
+          "input_tokens": 5878,
+          "length": 1,
+          "new_correct": 1,
+          "old_kept": 1,
+          "output_tokens": 7382,
+          "pass_both": 1,
+          "seconds": 36.525,
+          "visible": 1
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 1
+      },
+      "intermediate_reuse": {
+        "both": 2,
+        "explicit": {
+          "derived": 3,
+          "dual": 4,
+          "empty": 1,
+          "input_tokens": 17867,
+          "length": 1,
+          "new_correct": 3,
+          "old_kept": 4,
+          "output_tokens": 9776,
+          "pass_both": 3,
+          "seconds": 53.116,
+          "visible": 3
+        },
+        "explicit_only": 1,
+        "inline": {
+          "derived": 3,
+          "dual": 4,
+          "empty": 0,
+          "input_tokens": 16855,
+          "length": 1,
+          "new_correct": 3,
+          "old_kept": 3,
+          "output_tokens": 11586,
+          "pass_both": 3,
+          "seconds": 63.605,
+          "visible": 3
+        },
+        "inline_only": 1,
+        "n": 4,
+        "neither": 0
+      },
+      "operation_replacement": {
+        "both": 1,
+        "explicit": {
+          "derived": 1,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 6476,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 6669,
+          "pass_both": 1,
+          "seconds": 36.396,
+          "visible": 1
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 1,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 5880,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 6265,
+          "pass_both": 1,
+          "seconds": 33.208,
+          "visible": 1
+        },
+        "inline_only": 0,
+        "n": 2,
+        "neither": 1
+      },
+      "parameter_change": {
+        "both": 3,
+        "explicit": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 17727,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 8781,
+          "pass_both": 3,
+          "seconds": 47.845,
+          "visible": 3
+        },
+        "explicit_only": 0,
+        "inline": {
+          "derived": 3,
+          "dual": 0,
+          "empty": 1,
+          "input_tokens": 16715,
+          "length": 1,
+          "new_correct": 0,
+          "old_kept": 0,
+          "output_tokens": 8630,
+          "pass_both": 3,
+          "seconds": 46.368,
+          "visible": 3
+        },
+        "inline_only": 0,
+        "n": 4,
+        "neither": 1
+      }
+    }
+  },
+  "composition": {
+    "DeepSeek": {
+      "families": [
+        "105",
+        "223"
+      ],
+      "updated": {
+        "explicit": [
+          "105",
+          "223"
+        ],
+        "inline": [
+          "105"
+        ]
+      }
+    },
+    "Qwen": {
+      "families": [
+        "108",
+        "145",
+        "159"
+      ],
+      "updated": {
+        "explicit": [
+          "108",
+          "145",
+          "159"
+        ],
+        "inline": [
+          "159"
+        ]
+      }
+    }
+  },
+  "direct": {
+    "DeepSeek": {
+      "explicit": {
+        "correct": 2,
+        "length": 0,
+        "n": 2,
+        "passed_families": [
+          "105",
+          "223"
+        ]
+      },
+      "inline": {
+        "correct": 2,
+        "length": 0,
+        "n": 2,
+        "passed_families": [
+          "105",
+          "223"
+        ]
+      }
+    },
+    "Qwen": {
+      "explicit": {
+        "correct": 3,
+        "length": 0,
+        "n": 4,
+        "passed_families": [
+          "108",
+          "145",
+          "159"
+        ]
+      },
+      "inline": {
+        "correct": 3,
+        "length": 1,
+        "n": 4,
+        "passed_families": [
+          "108",
+          "145",
+          "159"
+        ]
+      }
+    }
+  }
+}

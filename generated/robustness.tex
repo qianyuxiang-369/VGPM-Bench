@@ -1,0 +1,23 @@
+\begin{center}
+\begin{minipage}{\columnwidth}
+\captionsetup{hypcap=false}
+\captionof{table}{Sensitivity of first-round joint success. Each row gives differences in percentage points on $n$ tasks per condition under default structural scoring.}\label{tab:robust}
+\centering
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Analysis & $n$ & Graph ($B-A$) & Plan ($C-B$) \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{DeepSeek}} \\
+Default & 75 & $+18.7$ & $-8.0$ \\
+Ignore trailing decimal zeros & 75 & $+18.7$ & $-8.0$ \\
+Exclude 14 additions & 61 & $+21.3$ & $-9.8$ \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Qwen}} \\
+Default & 75 & $+21.3$ & $-10.7$ \\
+Ignore trailing decimal zeros & 75 & $+21.3$ & $-9.3$ \\
+Exclude 14 additions & 61 & $+24.6$ & $-13.1$ \\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{center}

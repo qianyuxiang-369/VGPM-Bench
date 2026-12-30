@@ -1,0 +1,89 @@
+{
+  "DeepSeek": {
+    "frozen": {
+      "A": {
+        "delivery": 56,
+        "joint": 7,
+        "n": 75
+      },
+      "B": {
+        "delivery": 59,
+        "joint": 21,
+        "n": 75
+      },
+      "BA": 18.67,
+      "C": {
+        "delivery": 59,
+        "joint": 15,
+        "n": 75
+      },
+      "CB": -8.0
+    },
+    "zeros": {
+      "A": {
+        "delivery": 59,
+        "joint": 7,
+        "n": 75
+      },
+      "B": {
+        "delivery": 61,
+        "joint": 21,
+        "n": 75
+      },
+      "BA": 18.67,
+      "C": {
+        "delivery": 62,
+        "joint": 15,
+        "n": 75
+      },
+      "CB": -8.0
+    }
+  },
+  "Qwen": {
+    "frozen": {
+      "A": {
+        "delivery": 59,
+        "joint": 6,
+        "n": 75
+      },
+      "B": {
+        "delivery": 58,
+        "joint": 22,
+        "n": 75
+      },
+      "BA": 21.33,
+      "C": {
+        "delivery": 54,
+        "joint": 14,
+        "n": 75
+      },
+      "CB": -10.67
+    },
+    "zeros": {
+      "A": {
+        "delivery": 61,
+        "joint": 6,
+        "n": 75
+      },
+      "B": {
+        "delivery": 60,
+        "joint": 22,
+        "n": 75
+      },
+      "BA": 21.33,
+      "C": {
+        "delivery": 57,
+        "joint": 15,
+        "n": 75
+      },
+      "CB": -9.33
+    }
+  },
+  "first_round": {
+    "fractional_zeros_only": 15,
+    "invalid": 18,
+    "other_cells_or_order": 47,
+    "pass": 345,
+    "row_count": 25
+  }
+}

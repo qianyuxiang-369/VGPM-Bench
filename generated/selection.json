@@ -1,0 +1,29 @@
+{
+  "add": {
+    "multi": 23,
+    "multi_single_probe": 16,
+    "partial_only": 31,
+    "selected": 62
+  },
+  "all_replay": {
+    "expected_contrast": 243,
+    "reference_rejected_on_adapt": 4,
+    "reference_replay_failed": 3,
+    "source_accepted_on_adapt": 31,
+    "source_accepted_reference_rejected": 2,
+    "source_rejected_on_reuse": 17
+  },
+  "del": {
+    "multi": 5,
+    "multi_single_probe": 5,
+    "partial_only": 12,
+    "selected": 13
+  },
+  "eligible_replay": {
+    "expected_contrast": 62,
+    "reference_rejected_on_adapt": 1,
+    "reference_replay_failed": 1,
+    "source_accepted_on_adapt": 10,
+    "source_accepted_reference_rejected": 1
+  }
+}

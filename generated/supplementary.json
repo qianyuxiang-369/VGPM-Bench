@@ -1,0 +1,122 @@
+{
+  "eligible_wiring_controls": [
+    "case_230-del"
+  ],
+  "excluding_revisions": {
+    "DeepSeek": {
+      "delivery_base_clarified": [
+        169,
+        243
+      ],
+      "original_joint_AB": [
+        7,
+        21
+      ],
+      "strict_joint_AB": [
+        4,
+        4
+      ]
+    },
+    "Qwen": {
+      "delivery_base_clarified": [
+        171,
+        215
+      ],
+      "original_joint_AB": [
+        6,
+        22
+      ],
+      "strict_joint_AB": [
+        2,
+        14
+      ]
+    },
+    "n_controlled": 68,
+    "n_initial": 275,
+    "replay": {
+      "expected_contrast": 236,
+      "source_accepted_on_adapt": 22,
+      "source_rejected_on_reuse": 17
+    }
+  },
+  "lexical_overlap": {
+    "additions_above_matched_reuse": 71,
+    "auroc": 0.479125,
+    "n_pairs": 20000,
+    "positive_class": "REUSE",
+    "ties": 7,
+    "wins": 9579
+  },
+  "reference_replay": {
+    "both_rejected_edits": 4,
+    "changed": 54,
+    "complete_checks": 297,
+    "complete_edits": 197,
+    "eligible_changed": 12,
+    "eligible_failed": 1,
+    "eligible_retained": 62,
+    "reference_replay_failed": 3,
+    "retained": 243,
+    "reuse_rejected": 17,
+    "source_accepted_complete_edits": 33
+  },
+  "rescoring": {
+    "DeepSeek Base": {
+      "central": 189,
+      "n": 300,
+      "original": 169
+    },
+    "DeepSeek Clarified": {
+      "central": 267,
+      "joint_central": 4,
+      "joint_original": 4,
+      "n": 300,
+      "original": 244
+    },
+    "DeepSeek free-catalog": {
+      "central": 251,
+      "n": 300,
+      "original": 224
+    },
+    "DeepSeek free-empty": {
+      "central": 242,
+      "n": 300,
+      "original": 191
+    },
+    "LTA": {
+      "central": 71,
+      "joint_central": 21,
+      "joint_original": 19,
+      "n": 75,
+      "original": 57
+    },
+    "Qwen Base": {
+      "central": 192,
+      "n": 300,
+      "original": 171
+    },
+    "Qwen Clarified": {
+      "central": 238,
+      "n": 300,
+      "original": 216
+    },
+    "Qwen free-catalog": {
+      "central": 254,
+      "n": 300,
+      "original": 239
+    },
+    "Qwen free-empty": {
+      "central": 243,
+      "n": 300,
+      "original": 206
+    }
+  },
+  "wiring": {
+    "no_same_type_alternative": 22,
+    "output_preserving": 6,
+    "probe_execution_failed": 14,
+    "reference_delivery_failed": 1,
+    "reference_execution_failed": 1,
+    "separating": 13
+  }
+}

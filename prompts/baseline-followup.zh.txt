@@ -1,0 +1,1 @@
+你之前提交的 Genome run 已有状态更新或仍在执行。请用 genome_status 查询该 run 的状态与产物位置,并对照 requirement.md 判断产物是否满足任务要求:不满足可以继续修改(再次 genome_prepare_revision 后编辑副本、genome_run 运行)或改由自己完成;满足时用 genome_submit_run(run_id=...) 提交该 run。判分只看提交的 run;未提交视为未交付。完成本轮后结束。

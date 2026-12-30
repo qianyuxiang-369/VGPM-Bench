@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Reuse or Adapt? Benchmarking Verified Procedural Memory under Task Shifts"
+message: "If you use VGPM-Bench prompts, evaluation records, or analysis scripts, please cite this paper."
+type: software
+authors:
+  - family-names: Xiang
+    given-names: Qianyu
+    affiliation: Pyromind Dynamics
+  - family-names: Hu
+    given-names: Qingli
+    affiliation: Pyromind Dynamics
+  - family-names: Ding
+    given-names: Yicheng
+    affiliation: Pyromind Dynamics Inc.
+  - family-names: Niqi
+    given-names: Lyu
+    affiliation: Pyromind Dynamics Inc.
+repository-code: "https://github.com/qianyuxiang-369/VGPM-Bench"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Reuse or Adapt? Benchmarking Verified Procedural Memory under Task Shifts"
+  authors:
+    - family-names: Xiang
+      given-names: Qianyu
+    - family-names: Hu
+      given-names: Qingli
+    - family-names: Ding
+      given-names: Yicheng
+    - family-names: Niqi
+      given-names: Lyu
+  collection-title: "WSDM 2027 Workshop on Contextual Intelligence for AI Agents (Context4Agents '27)"
+  year: 2027

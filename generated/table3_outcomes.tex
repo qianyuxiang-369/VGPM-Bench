@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\caption{Counts under default structural scoring. \emph{Localized} counts runs with full structural credit. \emph{Both} counts runs that also delivered the requested files.}\label{tab:combined}
+\centering\normalsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr rr rr@{}}
+\toprule
+& & \multicolumn{3}{c}{All eligible edits} & \multicolumn{2}{c}{Additions} & \multicolumn{2}{c}{Deletions} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & Instructions & Delivered & Localized & Both & Localized & Both & Localized & Both \\
+\midrule
+\multicolumn{9}{@{}l}{\makebox[0pt][l]{\emph{Initial evaluation. Each row covers 75 tasks, with 62 additions and 13 deletions.}}} \\
+DeepSeek & Base & 35 & 6 & 5 & 2 & 1 & 4 & 4 \\
+ & Clarified & 57 & 4 & 4 & 2 & 2 & 2 & 2 \\
+ & Clarified + LTA & 57 & 21 & 19 & 17 & 15 & 4 & 4 \\
+\addlinespace[3pt]
+Qwen & Base & 30 & 9 & 9 & 6 & 6 & 3 & 3 \\
+ & Clarified & 50 & 8 & 8 & 6 & 6 & 2 & 2 \\
+\midrule
+\multicolumn{9}{@{}l}{\makebox[0pt][l]{\emph{Controlled comparison. First round for each model on the same 75 edits (62 additions and 13 deletions).}}} \\
+DeepSeek & A. Free choice & 56 & 7 & 7 & 3 & 3 & 4 & 4 \\
+ & B. Graph edits & 59 & 22 & 21 & 18 & 17 & 4 & 4 \\
+ & C. Graph edits + plan & 59 & 15 & 15 & 11 & 11 & 4 & 4 \\
+\addlinespace[3pt]
+Qwen & A. Free choice & 59 & 6 & 6 & 4 & 4 & 2 & 2 \\
+ & B. Graph edits & 58 & 24 & 22 & 20 & 18 & 4 & 4 \\
+ & C. Graph edits + plan & 54 & 17 & 14 & 16 & 13 & 1 & 1 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

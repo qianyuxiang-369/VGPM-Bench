@@ -1,0 +1,21 @@
+## Required workflow adaptation protocol
+
+Stage 1: Inspect the task and source graph using read-only tools as needed.
+Before calling any script modification or graph editing tool (including shell
+commands that write to scripts or graph files, or preparing an editable graph
+revision), emit a visible assistant message containing a structured plan:
+
+<workflow_edit_plan>
+{"remove_or_bypass": ["source node and action"], "insert_chains": ["predecessor node/output port -> new node chain -> successor node/input or root output port"], "rewire_consumer_ports": ["consumer input port: old producer/output -> new producer/output"]}
+</workflow_edit_plan>
+
+Replace the examples with concrete GraphTree node IDs and port names for this
+task. Use empty arrays for inapplicable fields. Emit the plan in visible text
+before the first mutation, not inside a tool call or private reasoning.
+
+Stage 2: Execute the plan as explicit GraphTree edits. Implement added business
+operations in dedicated new GraphTree nodes with their own scripts. Do not
+inline added operations into existing nodes' scripts. Implement requested
+removals or bypasses in the graph and update affected port bindings. If the
+plan changes, emit the updated plan before making the changed edits. Run the
+edited workflow and use genome_submit_run to submit its sealed run ID.

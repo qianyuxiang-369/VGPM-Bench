@@ -1,0 +1,7 @@
+## Required workflow adaptation protocol
+
+Implement the requested changes as explicit GraphTree edits. Implement added
+business operations in dedicated new GraphTree nodes with their own scripts.
+Do not inline added operations into existing nodes' scripts. Implement requested
+removals or bypasses in the graph and update affected port bindings. Run the
+edited workflow and use genome_submit_run to submit its sealed run ID.

@@ -1,0 +1,321 @@
+{
+  "draws": 20000,
+  "figure2a": {
+    "DeepSeek Clarified": [
+      99,
+      122,
+      75,
+      4
+    ],
+    "Qwen Clarified": [
+      138,
+      87,
+      70,
+      5
+    ]
+  },
+  "seed": 20261121,
+  "table3": {
+    "DeepSeek Base": [
+      84,
+      38,
+      47
+    ],
+    "DeepSeek Clarified": [
+      97,
+      67,
+      80
+    ],
+    "DeepSeek free-catalog": [
+      75,
+      88,
+      88
+    ],
+    "DeepSeek free-empty": [
+      76,
+      80,
+      86
+    ],
+    "Qwen Base": [
+      93,
+      35,
+      43
+    ],
+    "Qwen Clarified": [
+      95,
+      53,
+      68
+    ],
+    "Qwen free-catalog": [
+      82,
+      89,
+      83
+    ],
+    "Qwen free-empty": [
+      79,
+      83,
+      81
+    ]
+  },
+  "table4": {
+    "DeepSeek Clarified": {
+      "add": {
+        "cost_q1_median_q3": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "n": 67,
+        "nodes": 495,
+        "r1": 492,
+        "r2": 396
+      },
+      "all": {
+        "cost_q1_median_q3": [
+          0.0,
+          1.0,
+          4.0
+        ],
+        "n": 244,
+        "nodes": 1805,
+        "r1": 1714,
+        "r2": 1459
+      },
+      "del": {
+        "cost_q1_median_q3": [
+          2.0,
+          5.0,
+          7.25
+        ],
+        "n": 80,
+        "nodes": 593,
+        "r1": 505,
+        "r2": 366
+      },
+      "reuse": {
+        "cost_q1_median_q3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n": 97,
+        "nodes": 717,
+        "r1": 717,
+        "r2": 697
+      }
+    },
+    "Qwen Clarified": {
+      "add": {
+        "cost_q1_median_q3": [
+          1.0,
+          2.0,
+          5.0
+        ],
+        "n": 53,
+        "nodes": 386,
+        "r1": 384,
+        "r2": 309
+      },
+      "all": {
+        "cost_q1_median_q3": [
+          0.0,
+          1.0,
+          4.25
+        ],
+        "n": 216,
+        "nodes": 1591,
+        "r1": 1524,
+        "r2": 1317
+      },
+      "del": {
+        "cost_q1_median_q3": [
+          2.0,
+          5.0,
+          6.0
+        ],
+        "n": 68,
+        "nodes": 505,
+        "r1": 440,
+        "r2": 318
+      },
+      "reuse": {
+        "cost_q1_median_q3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n": 95,
+        "nodes": 700,
+        "r1": 700,
+        "r2": 690
+      }
+    }
+  },
+  "table5": {
+    "DeepSeek Base": {
+      "add": [
+        24,
+        2,
+        1
+      ],
+      "all": [
+        35,
+        6,
+        5
+      ],
+      "del": [
+        11,
+        4,
+        4
+      ]
+    },
+    "DeepSeek Clarified": {
+      "add": [
+        45,
+        2,
+        2
+      ],
+      "all": [
+        57,
+        4,
+        4
+      ],
+      "del": [
+        12,
+        2,
+        2
+      ]
+    },
+    "LTA": {
+      "add": [
+        45,
+        17,
+        15
+      ],
+      "all": [
+        57,
+        21,
+        19
+      ],
+      "del": [
+        12,
+        4,
+        4
+      ]
+    },
+    "Qwen Base": {
+      "add": [
+        22,
+        6,
+        6
+      ],
+      "all": [
+        30,
+        9,
+        9
+      ],
+      "del": [
+        8,
+        3,
+        3
+      ]
+    },
+    "Qwen Clarified": {
+      "add": [
+        40,
+        6,
+        6
+      ],
+      "all": [
+        50,
+        8,
+        8
+      ],
+      "del": [
+        10,
+        2,
+        2
+      ]
+    }
+  },
+  "table6": {
+    "ADD joint": {
+      "ci": [
+        11.2903,
+        32.2581
+      ],
+      "delta": 20.967741935483872,
+      "families": 62,
+      "gain": 13,
+      "loss": 0
+    },
+    "DELETE joint": {
+      "ci": [
+        -15.3846,
+        46.1538
+      ],
+      "delta": 15.384615384615385,
+      "families": 13,
+      "gain": 3,
+      "loss": 1
+    },
+    "Delivery": {
+      "ci": [
+        -6.6667,
+        6.4935
+      ],
+      "delta": 0.0,
+      "families": 67,
+      "gain": 3,
+      "loss": 3
+    },
+    "Joint": {
+      "ci": [
+        11.6883,
+        28.7671
+      ],
+      "delta": 20.0,
+      "families": 67,
+      "gain": 16,
+      "loss": 1
+    },
+    "Whole": {
+      "ci": [
+        13.9241,
+        32.0
+      ],
+      "delta": 22.666666666666668,
+      "families": 67,
+      "gain": 18,
+      "loss": 1
+    }
+  },
+  "traced_passes": {
+    "DeepSeek free-catalog": 112,
+    "DeepSeek free-empty": 0,
+    "Qwen free-catalog": 129,
+    "Qwen free-empty": 0
+  },
+  "wording": {
+    "DeepSeek Clarified": {
+      "ci": [
+        19.3333,
+        31.0
+      ],
+      "delta": 25.0,
+      "families": 100,
+      "gain": 79,
+      "loss": 4
+    },
+    "Qwen Clarified": {
+      "ci": [
+        9.0,
+        21.0
+      ],
+      "delta": 15.0,
+      "families": 100,
+      "gain": 66,
+      "loss": 21
+    }
+  }
+}

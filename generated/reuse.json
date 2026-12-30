@@ -1,0 +1,166 @@
+{
+  "DeepSeek": {
+    "changed_business_node_implementations_in_subset": {
+      "count": 84,
+      "denominator": 429,
+      "percent": 19.6
+    },
+    "changed_when_reuse_sufficient": {
+      "count": 15,
+      "denominator": 99,
+      "percent": 15.2
+    },
+    "scripts_only_among_delivered_additions": {
+      "count": 58,
+      "denominator": 67,
+      "percent": 86.6
+    },
+    "subset_tasks": [
+      "case_002-add",
+      "case_007-add",
+      "case_013-add",
+      "case_015-add",
+      "case_030-add",
+      "case_031-add",
+      "case_038-add",
+      "case_041-add",
+      "case_044-add",
+      "case_045-add",
+      "case_046-add",
+      "case_047-add",
+      "case_053-add",
+      "case_063-add",
+      "case_072-add",
+      "case_091-add",
+      "case_093-add",
+      "case_097-add",
+      "case_102-add",
+      "case_105-add",
+      "case_107-add",
+      "case_108-add",
+      "case_114-add",
+      "case_117-add",
+      "case_132-add",
+      "case_138-add",
+      "case_139-add",
+      "case_143-add",
+      "case_145-add",
+      "case_159-add",
+      "case_162-add",
+      "case_163-add",
+      "case_168-add",
+      "case_175-add",
+      "case_194-add",
+      "case_200-add",
+      "case_204-add",
+      "case_208-add",
+      "case_214-add",
+      "case_223-add",
+      "case_227-add",
+      "case_231-add",
+      "case_237-add",
+      "case_249-add",
+      "case_260-add",
+      "case_263-add",
+      "case_270-add",
+      "case_273-add",
+      "case_277-add",
+      "case_283-add",
+      "case_285-add",
+      "case_287-add",
+      "case_297-add",
+      "case_298-add",
+      "case_299-add",
+      "case_300-add",
+      "case_303-add",
+      "case_305-add"
+    ],
+    "unchanged_when_edit_needed": {
+      "count": 15,
+      "denominator": 197,
+      "percent": 7.6
+    }
+  },
+  "Qwen": {
+    "changed_business_node_implementations_in_subset": {
+      "count": 51,
+      "denominator": 239,
+      "percent": 21.3
+    },
+    "changed_when_reuse_sufficient": {
+      "count": 7,
+      "denominator": 98,
+      "percent": 7.1
+    },
+    "scripts_only_among_delivered_additions": {
+      "count": 33,
+      "denominator": 53,
+      "percent": 62.3
+    },
+    "subset_tasks": [
+      "case_002-add",
+      "case_007-add",
+      "case_010-add",
+      "case_013-add",
+      "case_015-add",
+      "case_029-add",
+      "case_030-add",
+      "case_031-add",
+      "case_039-add",
+      "case_041-add",
+      "case_044-add",
+      "case_093-add",
+      "case_105-add",
+      "case_107-add",
+      "case_108-add",
+      "case_117-add",
+      "case_132-add",
+      "case_138-add",
+      "case_140-add",
+      "case_143-add",
+      "case_163-add",
+      "case_177-add",
+      "case_204-add",
+      "case_214-add",
+      "case_237-add",
+      "case_249-add",
+      "case_260-add",
+      "case_263-add",
+      "case_270-add",
+      "case_285-add",
+      "case_297-add",
+      "case_300-add",
+      "case_303-add"
+    ],
+    "unchanged_when_edit_needed": {
+      "count": 47,
+      "denominator": 197,
+      "percent": 23.9
+    }
+  },
+  "source_graphs": {
+    "business": {
+      "maximum": 11,
+      "median": 7.0,
+      "minimum": 5,
+      "total": 735
+    },
+    "edges": {
+      "maximum": 13,
+      "median": 7.0,
+      "minimum": 3,
+      "total": 727
+    },
+    "families": 100,
+    "max_in_above_one": 65,
+    "max_out_above_one": 61,
+    "max_predecessors_above_one": 65,
+    "max_successors_above_one": 61,
+    "non_root": {
+      "maximum": 11,
+      "median": 8.0,
+      "minimum": 5,
+      "total": 760
+    }
+  }
+}
