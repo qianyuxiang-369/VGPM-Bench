@@ -10,7 +10,7 @@ VGPM-Bench evaluates how LLM agents reuse and adapt **executable workflow graphs
 
 This repository provides the **prompt templates**, **task-level evaluation records**, and **offline analysis scripts** needed to reproduce all tables, figures, bootstrap intervals, and sensitivity checks reported in the paper—using only the Python 3.10+ standard library with no external dependencies or network access.
 
-> **Scope note:** Running new model evaluations additionally requires the source workflows, task specifications, input bundles, and task-specific evaluators. The execution runtime and Pi-agent extension snapshot used in our execution-bound experiments are released separately in **[VGPM-Bench-Runtime](https://github.com/qianyuxiang-369/VGPM-Bench-Runtime)**. Raw PrepBench / Preppin' Data input files are not redistributed here (see [NOTICE.md](NOTICE.md)).
+> **Scope note:** Running new model evaluations additionally requires the source workflows, task specifications, input bundles, and task-specific evaluators. The execution runtime and Pi-agent extension snapshot used in our execution-bound experiments are released separately in **[AgentGenome-VGPM-Bench](https://github.com/qianyuxiang-369/AgentGenome-VGPM-Bench)**. Raw PrepBench / Preppin' Data input files are not redistributed here (see [NOTICE.md](NOTICE.md)).
 
 ## Quick Start: Reproduce All Paper Results
 
@@ -50,7 +50,7 @@ VGPM-Bench/
 
 ### Prompts & Runtime Note
 
-The shared execution-bound task prompts (`prompts/baseline-task.zh.txt` and `prompts/baseline-followup.zh.txt`) are provided verbatim in Chinese as used in our experiments, alongside English translations (`*.en.txt`) matching Appendix A.2 of the paper. The `genome_*` tool names inside those prompts correspond to the sealed workflow-execution runtime and Pi-agent plugin released in **[VGPM-Bench-Runtime](https://github.com/qianyuxiang-369/VGPM-Bench-Runtime)** (derived from the MIT-licensed AgentGenome / GraphTree runtime, with the benchmark extensions `allow_graph_edit`, `eval_readonly`, and `genome_submit_run`).
+The shared execution-bound task prompts (`prompts/baseline-task.zh.txt` and `prompts/baseline-followup.zh.txt`) are provided verbatim in Chinese as used in our experiments, alongside English translations (`*.en.txt`) matching Appendix A.2 of the paper. The `genome_*` tool names inside those prompts correspond to the sealed workflow-execution runtime and Pi-agent plugin released in **[AgentGenome-VGPM-Bench](https://github.com/qianyuxiang-369/AgentGenome-VGPM-Bench)** (derived from the MIT-licensed AgentGenome / GraphTree runtime, with the benchmark extensions `allow_graph_edit`, `eval_readonly`, and `genome_submit_run`).
 
 ## Citation
 
